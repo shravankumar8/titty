@@ -13,7 +13,7 @@ class SecurityAssessmentArgs(BaseModel):
 
 class SimpleSecurityTool(Tool):
     """Simple security assessment tool for downloaded repositories."""
-    
+    security_patterns: Dict[str, Any] = {}
     id: str = "security_assessment_tool"
     name: str = "Security Assessment Tool"
     description: str = "Performs security analysis on downloaded repository folders"
